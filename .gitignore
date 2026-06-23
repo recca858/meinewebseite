@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+*.log
+*.zip
+*.sql
+*.bak
+.DS_Store
+.vscode/
+.idea/
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
